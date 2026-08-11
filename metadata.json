@@ -1,0 +1,6 @@
+{
+  "name": "신안촌 본점 - 종로 남도토속음식점",
+  "description": "서울 종로구 사직로12길 8에 위치한 남도토속음식점 신안촌 본점입니다. 산낙지, 낙지꾸리와 남도 음식을 만나보세요. 예약 및 문의 02-725-7744.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
